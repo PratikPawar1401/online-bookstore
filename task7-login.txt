@@ -1,0 +1,6 @@
+Command:
+curl.exe -s -X POST http://localhost:5000/customer/login -H "Content-Type: application/json" --data-binary "@task-register-body.json"
+
+Output:
+{"message":"User successfully logged in","accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InN0dWRlbnQzIiwiaWF0IjoxNzc0MTg2Mjc3LCJleHAiOjE3NzQxODk4Nzd9.DDNu9qqbdM81dguzvylqhie-Au0yuA3qY9r90uzD1yY"}
+

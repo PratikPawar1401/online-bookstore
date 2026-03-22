@@ -1,0 +1,6 @@
+Command:
+curl.exe -s -X POST http://localhost:5000/customer/register -H "Content-Type: application/json" --data-binary "@task-register-body.json"
+
+Output:
+{"message":"User successfully registered"}
+

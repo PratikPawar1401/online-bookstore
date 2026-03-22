@@ -1,0 +1,6 @@
+Command:
+curl.exe -s https://api.github.com/repos/<your-github-username>/expressBookReview
+
+Output:
+Replace <your-github-username> with your account after pushing/forking. This local workspace cannot prove remote fork state.
+

@@ -1,0 +1,6 @@
+Command:
+curl.exe -s -X PUT http://localhost:5000/customer/auth/review/9780132350884 -H "Authorization: Bearer <accessToken>" -H "Content-Type: application/json" -d "{\"review\":\"Great practical software craftsmanship guide.\"}"
+
+Output:
+{"message":"Review added/updated successfully","reviews":{"bob":"A must-read for developers.","student2":"Great practical software craftsmanship guide."}}
+

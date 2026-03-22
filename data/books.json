@@ -1,0 +1,28 @@
+{
+  "9781593279509": {
+    "author": "Eric Matthes",
+    "title": "Python Crash Course",
+    "reviews": {
+      "alice": "Excellent introduction to Python."
+    }
+  },
+  "9780132350884": {
+    "author": "Robert C. Martin",
+    "title": "Clean Code",
+    "reviews": {
+      "bob": "A must-read for developers."
+    }
+  },
+  "9781617294136": {
+    "author": "Mark J. Price",
+    "title": "C# 8 and .NET Core 3.0",
+    "reviews": {}
+  },
+  "9781491950296": {
+    "author": "Luciano Ramalho",
+    "title": "Fluent Python",
+    "reviews": {
+      "charlie": "In-depth and practical."
+    }
+  }
+}

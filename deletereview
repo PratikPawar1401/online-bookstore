@@ -1,0 +1,6 @@
+Command:
+curl.exe -s -X DELETE http://localhost:5000/customer/auth/review/9780132350884 -H "Authorization: Bearer <accessToken>"
+
+Output:
+{"message":"Review deleted successfully","reviews":{"bob":"A must-read for developers."}}
+
